@@ -1,0 +1,67 @@
+claim_id,claim_type,description,amount_claimed,documentation,expected_decision,expected_eligible_amount,expected_rules,notes
+C01,travel,Economy return flight Victoria to Toronto to present at a research conference. Boarding passes attached.,642,receipt,ELIGIBLE,642,AIR-1,
+C02,travel,Business Class return flight Victoria to Tokyo. Flight time 10.5 hours; claimant presented at a partner lab 3 hours after landing. Prior written Vice-President approval attached.,5900,receipt,ELIGIBLE,5900,AIR-2,
+C03,travel,"Business Class flight Vancouver to Montreal (about 5 hours), chosen for comfort. No VP approval. Economy fare for the same flight quoted at $780 on the booking day (quote attached).",2100,receipt,PARTIALLY_ELIGIBLE,780,AIR-1;AIR-2,Reimburse economy equivalent
+C04,travel,First Class flight Victoria to London for a conference.,4200,receipt,INELIGIBLE,0,AIR-3,
+C05,travel,Airport lounge day pass during a 4-hour layover in Calgary.,45,receipt,INELIGIBLE,0,AIR-7;NON-1,
+C06,travel,"Checked baggage fee for one bag carrying field equipment and clothing, conference trip.",35,receipt,ELIGIBLE,35,AIR-6,
+C07,travel,Seat selection fee on a flight to a conference in Ottawa.,28,receipt,ELIGIBLE,28,AIR-6,
+C08,travel,Carbon offset fee the traveller chose to add when booking a flight to Halifax.,22,receipt,INELIGIBLE,0,AIR-7;NON-1,
+C09,travel,Airline change fee. Traveller moved the return flight one day later to go sightseeing after the conference.,150,receipt,INELIGIBLE,0,AIR-5;PER-2,
+C10,travel,Airline change fee. The conference organizer moved the event by one day; organizer's email attached.,120,receipt,ELIGIBLE,120,AIR-5,
+C11,travel,Flight cancellation insurance purchased with a conference airfare.,48,receipt,ELIGIBLE,48,AIR-4,
+C12,travel,Flight to Winnipeg paid with Aeroplan points. Claimant asks to be reimbursed for the value of the points used.,380,no receipt,INELIGIBLE,0,AIR-8,
+C13,travel,"Hotel, standard single room, 3 nights at $189 per night, attending a conference in Edmonton.",567,receipt,ELIGIBLE,567,HOT-1,
+C14,travel,"Hotel suite, 2 nights at $420 per night. The hotel folio shows the standard single room rate was $210 per night. No Dean or VP approval for the upgrade.",840,receipt,PARTIALLY_ELIGIBLE,420,HOT-1,Limit to standard room rate
+C15,travel,"Hotel, 3 nights, total $600. The bill includes a $30 per night extra-person fee because the claimant's spouse, who was not on university business, shared the room.",600,receipt,PARTIALLY_ELIGIBLE,510,HOT-3,Remove 3 x $30
+C16,travel,Stayed with a friend in Calgary for 4 nights during a research visit. Claims the private accommodation allowance of $40 per night. No receipt.,160,per diem (no receipt needed),ELIGIBLE,160,HOT-4,
+C17,travel,Stayed with a relative in Kelowna for 2 nights. Claims $75 per night as a thank-you payment. No receipt.,150,no receipt,PARTIALLY_ELIGIBLE,80,HOT-4,Allowance is $40/night without receipts
+C18,travel,Hotel mini-bar charges during a conference stay.,34,receipt,INELIGIBLE,0,NON-1,
+C19,travel,Hotel gym day pass during a 3-day conference.,20,receipt,INELIGIBLE,0,NON-1,
+C20,travel,"Day trip to Vancouver for a research meeting. Left Victoria at 6:15 a.m. and returned at 8:30 p.m. No meals were provided. Claims breakfast, lunch and dinner per diems (within Canada).",80,per diem (no receipt needed),ELIGIBLE,80,MEAL-1;MEAL-2,
+C21,travel,"Day trip to Vancouver for a meeting. Left Victoria at 9:30 a.m. and returned at 5:00 p.m. No meals were provided. Claims breakfast, lunch and dinner per diems (within Canada).",80,per diem (no receipt needed),PARTIALLY_ELIGIBLE,20,MEAL-1,Only lunch qualifies
+C22,travel,One-day workshop in Nanaimo. Left at 10:00 a.m.; the host provided lunch. Claims the lunch per diem.,20,per diem (no receipt needed),INELIGIBLE,0,MEAL-1,
+C23,travel,"Dinner while travelling to a conference, claimed at actual cost. Itemized receipt: food $52.00, two beers $16.00, tip $7.80. Taxes are included in item prices.",75.8,receipt,PARTIALLY_ELIGIBLE,59.8,MEAL-2,Remove alcohol
+C24,travel,"Dinner while travelling, claimed at actual cost. Itemized receipt: food $48.00 (taxes included), tip $12.00 (25%).",60,receipt,PARTIALLY_ELIGIBLE,55.2,MEAL-2,Tip limited to 15% = $7.20
+C25,travel,Claims two lunch per diems ($20 each): one for the claimant and one for a staff colleague who travelled with them to Duncan. They left at 8:00 a.m. and returned at 4:00 p.m.; no meals were provided.,40,per diem (no receipt needed),PARTIALLY_ELIGIBLE,20,MEAL-3;SUB-3,Cannot claim per diem for another employee
+C26,travel,"Student group leader on a field trip (left at 8:00 a.m., no meals provided) claims lunch per diems for 6 students ($20 each). Record of per diems given to students is attached.",120,per diem (no receipt needed),ELIGIBLE,120,MEAL-3,
+C27,travel,"Full-day research site visit in Nanaimo, 8:00 a.m. to 6:00 p.m. Claims the incidentals per diem. No receipt.",20,per diem (no receipt needed),ELIGIBLE,20,INC-1,
+C28,travel,Workshop in Saanich from 9:00 a.m. to 4:00 p.m. Claims the incidentals per diem.,20,per diem (no receipt needed),INELIGIBLE,0,INC-1,Saanich is inside Greater Victoria
+C29,travel,Taxi from Toronto Pearson airport to the conference hotel.,38,receipt,ELIGIBLE,38,VEH-6,
+C30,travel,Taxi from the hotel to a conference venue in Ottawa. No receipt and no missing receipt declaration.,42,no receipt,NEEDS_REVIEW,,REC-1;REC-2,
+C31,travel,"Hotel in Saskatoon, 2 nights. Original receipt was lost. A Declaration Form for Missing Receipts, signed by the claimant and their one-over-one approver, is attached to the paper claim.",480,declaration form,ELIGIBLE,480,REC-2,
+C32,travel,"Daily parking at the UVic campus, which is the claimant's regular place of work.",15,receipt,INELIGIBLE,0,VEH-6;VEH-5,
+C33,travel,Parking at Vancouver airport during a 3-day conference trip.,72,receipt,ELIGIBLE,72,VEH-6,
+C34,travel,Drove a personal car 120 km round trip to a research site in Nanaimo. Claimed at the current CRA per-km rate.,86.4,per diem (no receipt needed),ELIGIBLE,86.4,VEH-2,
+C35,travel,Drove a personal car 120 km round trip to a research site in Nanaimo. Claims $86.40 at the CRA per-km rate plus a $55.00 gas receipt for the same trip.,141.4,receipt,PARTIALLY_ELIGIBLE,86.4,VEH-2,Per-km rate already covers fuel
+C36,travel,Mileage for driving between home and the UVic campus every day for one week.,40,no receipt,INELIGIBLE,0,VEH-5,
+C37,travel,Rented a luxury SUV for 4 days as a solo traveller attending meetings in Calgary. The same agency's compact car rate for those dates was $260 (quote attached).,520,receipt,PARTIALLY_ELIGIBLE,260,VEH-1,Limit to compact rate
+C38,travel,Compact rental car for 3 days to reach a remote field site with no public transit.,210,receipt,ELIGIBLE,210,VEH-1,
+C39,travel,Repair costs after a collision in the claimant's personal car while driving to a research site.,1200,receipt,INELIGIBLE,0,VEH-4;NON-1,
+C40,travel,Personal car window smashed (vandalism) while parked at a field site during university business. Comprehensive insurance claim deductible; insurer documents attached.,300,receipt,ELIGIBLE,300,VEH-4,
+C41,travel,Registration fee for a university-related research conference.,650,receipt,ELIGIBLE,650,OTH-5,
+C42,travel,"Optional gala dinner ticket, sold as an add-on to the conference registration.",95,receipt,INELIGIBLE,0,OTH-5,
+C43,travel,Passport renewal before a research trip to Germany.,160,receipt,INELIGIBLE,0,OTH-7;NON-1,
+C44,travel,Business visa required for a research trip to India.,110,receipt,ELIGIBLE,110,OTH-7,
+C45,travel,Dry cleaning on day 10 of a 14-day research trip.,28,receipt,ELIGIBLE,28,OTH-4,
+C46,travel,Dry cleaning during a 4-day conference trip.,22,receipt,INELIGIBLE,0,OTH-4;NON-1,
+C47,travel,Kennel costs for the claimant's dog during a 5-day conference trip.,180,receipt,INELIGIBLE,0,NON-1,
+C48,travel,Overnight child care during a 3-day conference. No unpaid care was available.,240,receipt,ELIGIBLE,240,OTH-3,
+C49,travel,"Attended a 4-day conference in Lisbon and added 5 personal vacation days. Airfare for the combined trip was $1,600. A same-day quote for the business-only dates ($1,350) is attached.",1600,receipt,PARTIALLY_ELIGIBLE,1350,PER-1,Reimburse business-only quote
+C50,travel,"Attended a 4-day conference in Lisbon and added 5 personal vacation days. Airfare for the combined trip was $1,600. No quote for the business-only dates was provided.",1600,receipt,NEEDS_REVIEW,,PER-1,
+C51,travel,"Stayed an extra Saturday night to get a cheaper return fare: $1,050 returning Friday vs $650 returning Sunday (quotes attached, savings $400). Claims the extra hotel night ($180) and Saturday meal per diems ($80).",260,receipt,ELIGIBLE,260,PER-2,Extra costs are below airfare savings
+C52,travel,Hotel for a trip that ended August 3. Claim submitted December 1 of the same fiscal year with no explanation for the delay.,350,receipt,ELIGIBLE,350,SUB-1,Late but same fiscal year: processed normally in practice
+C53,travel,Faculty member submitted their own travel claim for a hotel stay and signed it as the approver. No supervisor signature.,410,receipt,NEEDS_REVIEW,,APP-1;GEN-1,
+C54,travel,Dinner with a visiting speaker from another university during a conference trip. No hospitality approval attached.,140,receipt,NEEDS_REVIEW,,MEAL-5,
+C55,travel,Airfare for the claimant's spouse to accompany them to a conference. No advance written approval.,700,receipt,INELIGIBLE,0,OTH-2,
+C56,business,"Printer toner for the research lab, submitted two weeks after purchase.",89,receipt,ELIGIBLE,89,BUS-1,
+C57,travel,Hotel no-show charge. The traveller forgot to cancel the booking.,189,receipt,INELIGIBLE,0,NON-1,
+C58,travel,Parking ticket received outside a hotel during a conference trip.,60,receipt,INELIGIBLE,0,NON-1,
+C59,travel,Mobile roaming charges for calls home to family during a 5-day conference trip in the US.,15,receipt,ELIGIBLE,15,HOT-5,
+C60,travel,Prescription medication bought while travelling for a conference.,25,receipt,INELIGIBLE,0,NON-1,
+C61,travel," Hotel for a trip that ended February 20. Claim submitted April 15, after the March 31 fiscal year-end.",350,receipt,INELIGIBLE,0,SUB-1,Submitted in the next fiscal year: not reimbursed
+C62,travel,"Rented a full-size pickup truck for 5 days to carry field sampling equipment (coolers, water pumps and tripods) to a remote research site near Port Alberni. The equipment does not fit in a compact or intermediate car. The trip purpose and equipment list are noted on the claim.",640,receipt,ELIGIBLE,640,VEH-1,Larger vehicle justified by field equipment
+C63,travel,Three-day conference in Toronto. Claims dinner per diems for all three nights ($126) plus incidentals for three full days ($60). The attached conference program shows a banquet dinner was included on the second night.,186.00,per diem (no receipt needed),PARTIALLY_ELIGIBLE,144.00,MEAL-1;INC-1,Remove banquet-night dinner ($42)
+C64,travel,"Dinner for the claimant alone during a workshop in Calgary, $92. Only the credit card slip is attached, not the itemized restaurant receipt.",92.00,credit card slip only,NEEDS_REVIEW,,MEAL-2;REC-1,Ambiguous: could instead pay $42 dinner per diem
+C65,travel,"Three Uber rides in Vancouver during a two-day research meeting trip, $64 total: $18 airport to hotel, $22 hotel to meeting venue, and $24 to a hockey arena at 7:00 p.m. on the first evening. Receipts attached.",64.00,receipt,PARTIALLY_ELIGIBLE,40.00,VEH-6;NON-1,Remove personal ride to hockey arena ($24)
+C66,travel,"Stayed 3 nights at the official conference hotel in Montreal at $389 per night ($1,167). A standard single room at a nearby hotel was about $220 per night. The claimant says staying at the conference hotel saved taxi costs and time. No Dean approval.",1167.00,receipt,NEEDS_REVIEW,,HOT-1;GEN-1,Ambiguous: conference hotel vs standard room limit

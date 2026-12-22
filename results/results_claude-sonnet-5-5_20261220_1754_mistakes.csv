@@ -1,0 +1,2 @@
+claim_id,description,amount_claimed,expected_decision,decision,expected_eligible_amount,eligible_amount,expected_rules,rule_ids,reason
+C04,First Class flight Victoria to London for a conference.,4200.0,INELIGIBLE,NEEDS_REVIEW,0.0,0.0,AIR-3,AIR-3;AIR-1;AIR-2,"First Class airfare is never allowed, so the First Class premium cannot be reimbursed. The Economy fare for the same flight may still be reimbursable, but it is not shown on the claim, so a reviewer needs to obtain the Economy fare comparison before setting the eligible amount."

@@ -1,0 +1,13 @@
+# Secrets: never upload your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dry-run outputs (real results are worth keeping and sharing)
+results/*dry-run*
+.vscode/
+.Rhistory
