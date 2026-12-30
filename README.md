@@ -225,7 +225,7 @@ python checker.py --claim 'Taxi from airport to hotel, Toronto' --amount 38 --do
 ## About
 
 I'm a data and business analyst with an MSc in Data Science & Analytics (University of Calgary) and a
-background in research finance and healthcare analytics. Contact: camilamdelgado@hotmail.com
+background in research finance and healthcare analytics.
 
 *This is an independent portfolio project. It uses only publicly available UVic policy documents and
 made-up claims, contains no real claim data, and is not affiliated with or endorsed by the University of
